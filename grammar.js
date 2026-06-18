@@ -332,6 +332,8 @@ module.exports = grammar({
         '??',
         '?:',
 
+        '&&',
+        '||',
         'and',
         'xor',
         'or',
